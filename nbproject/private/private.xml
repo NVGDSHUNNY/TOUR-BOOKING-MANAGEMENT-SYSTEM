@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group name="DE1">
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/controller/AdminUserServlet.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/controller/BookingServlet.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/controller/AdminVoucherServlet.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/admin/schedule-bookings.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/controller/MyBookingServlet.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/guide/schedule.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/common/admin-sidebar.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/admin/schedule-form.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/controller/GuideScheduleServlet.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/auth/register.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/guide/checkin.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/client/home.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/models/Review.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/guide/schedule-list.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/admin/booking-list.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/models/Tour.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/admin/booking-detail.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/guide/schedule-bookings.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/models/Account.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/dal/BookingDAO.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/controller/HomeServlet.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/controller/EncodingFilter.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/auth/login.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/controller/LoginServlet.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/models/Category.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/common/error-403.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/client/payment-result.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/admin/schedule-list.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/admin/voucher-form.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/models/Voucher.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/models/Payment.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/models/Booking.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/models/RatingSummary.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/controller/LogoutServlet.java</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/web/WEB-INF/views/admin/user-list.jsp</file>
+            <file>file:/C:/Users/datde/.gemini/antigravity-ide/scratch/TourManagementSystem/src/java/models/TourSchedule.java</file>
+        </group>
+    </open-files>
+</project-private>
