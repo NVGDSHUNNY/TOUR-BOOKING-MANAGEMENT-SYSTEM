@@ -1,0 +1,9 @@
+THƯ MỤC WEB-INF/lib (DÀNH CHO DỰ ÁN JAVA WEB KHÔNG DÙNG MAVEN):
+
+Để dự án chạy mượt mà trên NetBeans / Eclipse / Tomcat, bạn chỉ cần copy các file .jar sau vào thư mục này:
+
+1. jstl-1.2.jar               (Thư viện JSTL phục vụ c:forEach, c:if, fmt:formatNumber)
+2. mssql-jdbc-x.x.x.jar       (Thư viện kết nối CSDL SQL Server)
+3. servlet-api.jar            (Đã có sẵn trong thư mục lib của Tomcat, không cần copy nếu dùng NetBeans)
+
+* Trong NetBeans: Bạn chỉ cần chuột phải vào thư mục "Libraries" trong dự án -> Chọn "Add JAR/Folder" -> Chọn các file .jar trong thư mục này.
