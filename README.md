@@ -8,7 +8,7 @@ Dự án Web Quản Lý và Đặt Tour Du Lịch trực tuyến chuẩn **Java 
 - **Cổng thanh toán Mock Sandbox**: Hỗ trợ VNPay Sandbox, VietQR 24/7 và thẻ quốc tế.
 - **Voucher khuyến mãi**: Áp dụng mã giảm giá thời gian thực qua AJAX.
 - **Đánh giá & xếp hạng**: Khách hàng đánh giá sao (1-5 sao) và nhận xét tour sau khi hoàn thành.
-- **File WAR sẵn sàng**: Đã đóng gói sẵn tại `dist/TourManagementSystem.war`.
+
 
 ---
 
