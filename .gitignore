@@ -1,0 +1,20 @@
+# Build output
+/build/
+/dist/
+
+# NetBeans
+/nbproject/private/
+/nbproject/cache/
+
+# Temporary files
+*.class
+*.log
+*.tmp
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
